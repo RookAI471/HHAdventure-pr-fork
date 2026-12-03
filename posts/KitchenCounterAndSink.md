@@ -1,10 +1,10 @@
 ---
 title: "Kitchen Counter and Sink"
 date: 2026-11-30
-description: "Finishing our van kitchen with a butcher-block counter, a matching backsplash, and the sink saved from our previous kitchen."
+description: "Adding a butcher-block counter to our van kitchen, a matching backsplash, and the sink saved from our previous kitchen."
 ---
 
-With the kitchen cabinet and wall completed, it was time to finish the kitchen project with a new counter and install the sink we had saved from our previous kitchen.
+With the kitchen cabinet and wall completed, it was time to add a new counter and install the sink we had saved from our previous kitchen.
 
 We started with a piece of butcher block measuring 60 inches long, 25 inches wide, and 1.5 inches thick.
 
@@ -54,6 +54,6 @@ With the sink back in place, the finished counter and kitchen wall finally came 
 
 ![The finished sink, butcher-block counter, backsplash, and kitchen wall](/images/Kitchen%20CounterSink/IMG_0831.jpg)
 
-![A full view of the completed van kitchen](/images/Kitchen%20CounterSink/IMG_0827.jpg)
+![A full view of the van kitchen with the counter and sink installed](/images/Kitchen%20CounterSink/IMG_0827.jpg)
 
-Finishing the kitchen marks a big milestone: the largest portions of the van build are now complete. We still have some small trim details up front and the van's garage to go, but the major work on our living space is behind us.
+Getting the counter and sink installed marks a big milestone for the kitchen. I still need to build and install the kitchen drawers. After that, we have some small trim details up front and the van's garage to go, but the largest portions of the van build are now behind us.

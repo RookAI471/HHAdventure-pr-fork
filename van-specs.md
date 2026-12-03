@@ -14,8 +14,8 @@ A quick reference for the current build.
 - Family camper build
 - Phase 1 basic camping setup completed for summer 2025
 - Phase 2 has added better sleeping, storage, insulation, power, lighting, and interior finishes
-- Permanent kitchen completed; the largest portions of the build are now finished
-- Current build focus: small trim details up front and finishing the garage
+- Permanent kitchen counter and sink installed; kitchen drawers still to be built and installed
+- Current build focus: building and installing the kitchen drawers, small trim details up front, and finishing the garage
 
 ## Sleeping and layout
 
@@ -60,7 +60,8 @@ A quick reference for the current build.
 - Sink retained from the previous kitchen, with water supply and grey-water containers connected below
 - Under-sink storage for the bed step stool
 - Fridge cabinet added to secure the refrigerator and create extra storage
-- Kitchen supply drawer added
+- Earlier kitchen supply drawer added as part of the fridge-cabinet project
+- Drawers for the new permanent kitchen cabinet still to be built and installed
 - Toilet cabinet door added
 - Rear cargo door pockets, side door pocket, and headliner storage added
 - Zippered upper cabinets added for clothing and smaller camping gear

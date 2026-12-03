@@ -47,6 +47,6 @@ This is the build timeline for our Ford Transit van, from the first clean-out th
 
 ## Where the build stands
 
-With the permanent kitchen finished, the largest portions of the van build are complete. Small trim details up front and the garage are next. We're continuing to use the van between projects and letting that experience guide the finishing touches.
+With the kitchen counter and sink installed, the largest portions of the van build are complete. The kitchen drawers still need to be built and installed, along with small trim details up front and finishing the garage. We're continuing to use the van between projects and letting that experience guide the finishing touches.
 
 See the [van specs](/van-specs/) for what's installed, or visit [About](/about/) for the story behind our family adventure and where we're headed next.
