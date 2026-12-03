@@ -14,7 +14,9 @@ A GFCI compares the current flowing out on the hot wire with the current returni
 
 One useful thing I learned was that a GFCI can also protect outlets farther along the circuit when they are correctly connected to its load terminals. That meant the GFCI itself did not need to be in the kitchen. Instead, I placed it closer to the power source in the van's garage, with a regular outlet in the kitchen downstream of it.
 
-![Regular AC outlet being wired for the kitchen](/images/KitchenElectrical/IMG_0769.jpg)
+I also learned that the GFCI's Line and Load connections needed to be kept straight: the incoming power connects to Line, while the downstream outlet connects to Load. Here I was connecting the hot wire to the Line side of the GFCI.
+
+![Connecting the hot wire to the Line side of the GFCI](/images/KitchenElectrical/IMG_0769.jpg)
 
 ![GFCI outlet and box in the van's garage, closer to the power source](/images/KitchenElectrical/IMG_0772.jpg)
 
