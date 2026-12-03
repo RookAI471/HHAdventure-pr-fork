@@ -41,25 +41,12 @@ This is the build timeline for our Ford Transit van, from the first clean-out th
 - [Upper Walls and Cabinets](/posts/UpperWallsAndCabinets/) - finishing the upper walls and adding organized storage
 - [Van Capsule Interior](/posts/VanCapsuleInterior/) - trimming out the window capsules with custom boxes, panels, and upholstery
 - [Driver Side Wall](/posts/DriverSideWall/) - birch shelving, hand-knotted nets, and a stowable table
+- [Kitchen Wall and Cabinets](/posts/KitchenWallAndCabinets/) - building the inset spice shelf, finished wall, and custom kitchen cabinet structure
+- [Kitchen Electrical](/posts/KitchenElectrical/) - finishing the AC and USB outlets and adding dimmable LED kitchen lighting
+- [Kitchen Counter and Sink](/posts/KitchenCounterAndSink/) - fitting and finishing the butcher-block counter, making a matching backsplash, and reinstalling our sink
 
-## Current direction
+## Where the build stands
 
-The ceiling, upper walls, lighting, upper cabinets, and capsule window trim are now installed. The driver's side now also has custom birch shelving, hand-knotted storage nets, and a butcher-block table that stows against the wall when not in use.
+With the permanent kitchen finished, the largest portions of the van build are complete. Small trim details up front and the garage are next. We're continuing to use the van between projects and letting that experience guide the finishing touches.
 
-We are still using the van between projects, which lets us test each addition before deciding what to build next. The current focus is on the permanent kitchen and final kitchen electrical.
-
-## What's next
-
-The plan is to keep using the van while we keep building it. We expect to do one or two weekend trips a month, keep testing what works, and continue planning the rest of Phase 2.
-
-The next build priorities are:
-
-- Remaining interior wall work
-- A permanent wood kitchen designed for the van, with more drawers, cabinets, and a nook for spices
-- Final electrical, including kitchen lights and a kitchen GFCI plug
-
-As always, we are trying to take our time, use the van between projects, and let that experience guide the final design.
-
-Tentatively, we are thinking about taking our first real one-week trips next spring, likely within a few hundred miles of Sacramento. Those trips will be the first bigger test of the water systems, electrical system, refrigerator, and how well our supplies work for a longer stretch.
-
-After that, once we can make a two-week trip work, the first big target on the dream list is the Southwest, including the Grand Canyon. There are plenty of other ideas after that, but for now we are still pretty focused on finishing the build.
+See the [van specs](/van-specs/) for what's installed, or visit [About](/about/) for the story behind our family adventure and where we're headed next.
