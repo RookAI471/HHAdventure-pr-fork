@@ -14,7 +14,8 @@ A quick reference for the current build.
 - Family camper build
 - Phase 1 basic camping setup completed for summer 2025
 - Phase 2 has added better sleeping, storage, insulation, power, lighting, and interior finishes
-- Current build focus: remaining walls, permanent kitchen, and final kitchen electrical
+- Permanent kitchen completed; the largest portions of the build are now finished
+- Current build focus: small trim details up front and finishing the garage
 
 ## Sleeping and layout
 
@@ -31,7 +32,9 @@ A quick reference for the current build.
 - DC fuse panel and lighting circuits
 - Twelve dimmable LED ceiling lights
 - Individual reading lights
-- USB power in the kitchen area
+- Kitchen AC outlet with upstream GFCI protection in the garage, connected to the Yeti 1500x
+- Kitchen LED strip lighting with a dimmer switch
+- USB outlet reinstalled in the finished kitchen wall
 
 ## Exterior, structure, and interior finishes
 
@@ -47,7 +50,15 @@ A quick reference for the current build.
 
 ## Kitchen and storage
 
-- Original Phase 1 temporary kitchen used Ikea furniture
+- Original Phase 1 Ikea kitchen replaced with a custom permanent kitchen
+- Insulated kitchen wall with a finished 1/4-inch panel and inset spice shelf
+- Individually fitted kitchen cabinet structure, with the base bolted through the van floor
+- Cabinet door on the section nearest the bed
+- Butcher-block counter cut from a 60-inch-long, 25-inch-wide, 1.5-inch-thick slab, tapered alongside the passenger bench seat
+- Matching 0.75-inch-thick backsplash made from counter offcuts
+- Five coats of food-safe varnish on the main counter face
+- Sink retained from the previous kitchen, with water supply and grey-water containers connected below
+- Under-sink storage for the bed step stool
 - Fridge cabinet added to secure the refrigerator and create extra storage
 - Kitchen supply drawer added
 - Toilet cabinet door added
