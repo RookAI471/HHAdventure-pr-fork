@@ -7,17 +7,17 @@ title: About
 
 We are HH Adventure. This is our family's van build and the adventures that follow—our reminder that "someday" isn't on any calendar.
 
-![Enjoying time outdoors together beside a waterfall](/images/About/IMG_0221.jpg)
+<div class="about-gallery">
+  <img src="/images/About/IMG_0221.jpg" alt="Enjoying time outdoors together beside a waterfall">
+  <img src="/images/IMG_4130sm.jpg" alt="Cleaning out the van together at the beginning of our build">
+  <img src="/images/IMG_5916.jpg" alt="Taking a moment for snuggles in the van">
+</div>
 
 Society has convinced us that we need to follow a script that maximizes productivity while leaving only short, scheduled bursts for happiness. For our family, building the van is about taking back our time, in-sourcing our productivity, and reimagining purpose through creativity and exploration.
-
-![Cleaning out the van together at the beginning of our build](/images/IMG_4130sm.jpg)
 
 We spent 20 years working toward early retirement. Now we're using those savings to fund our travels and put that time back into our family. Building the van ourselves is part of that: learning, creating, and shaping something around the life we want to live.
 
 Our son is homeschooled and road-schooled, getting the attention and education he needs while broadening his horizons through travel and hands-on experiences.
-
-![Taking a moment for snuggles in the van](/images/IMG_5916.jpg)
 
 One thing we've learned is that our plan, like any plan, will need to adapt. It isn't about having the perfect plan but rather about developing a mindset that embraces change, harnesses adversity, and grows comfortable with uncertainty.
 

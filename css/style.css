@@ -121,6 +121,29 @@ h2 { font-size: 1.35rem; }
   padding: 0 0.25rem;
 }
 
+.about-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.4rem, 1.5vw, 0.75rem);
+  margin: 1.5rem 0;
+  max-width: 100%;
+}
+
+.main .about-gallery figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.main .about-gallery img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.main .about-gallery figcaption {
+  display: none;
+}
+
 .main video {
   max-width: 100%;
   height: auto;
